@@ -14,15 +14,15 @@ x install croc
 
 ## 代码洞察
 
-合计: **94,444** 行代码（覆盖前 5 种语言、共 **352** 个文件）。
+合计: **97,492** 行代码（覆盖前 5 种语言、共 **365** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 53,303 | 2,585 | 4,848 | 245 |
-| TypeScript | 14,509 | 95 | 802 | 69 |
-| Json | 14,111 | 0 | 0 | 20 |
-| Tsx | 5,163 | 12 | 320 | 17 |
-| Css | 3,601 | 0 | 649 | 1 |
+| Go | 54,099 | 2,621 | 4,901 | 251 |
+| TypeScript | 15,486 | 102 | 831 | 71 |
+| Json | 14,757 | 0 | 0 | 22 |
+| Tsx | 5,446 | 12 | 335 | 20 |
+| Css | 3,930 | 0 | 711 | 1 |
 
 ## OpenSSF Scorecard 评分
 
@@ -48,22 +48,22 @@ x install croc
 
 ## 流行度
 
-- **Star**: 41,074 · **Fork**: 1,666 · **开放 issue**: 644 · **贡献者**: 159
+- **Star**: 41,082 · **Fork**: 1,667 · **开放 issue**: 644 · **贡献者**: 158
 
 ## 累计统计
 
-- **发布数**: 234 · **已合并 PR**: 503 · **开放 PR**: 0 · **已关闭 issue**: 642 · **开放 issue**: 2 · **提交数**: 2615
+- **发布数**: 234 · **已合并 PR**: 508 · **开放 PR**: 1 · **已关闭 issue**: 642 · **开放 issue**: 2 · **提交数**: 2620
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 8 | 35 | 0 | 7 | 1 | 0 |
-| last60d | 2026-09-30 | 9 | 67 | 0 | 12 | 1 | 0 |
-| 90d | 2026-08-31 | 15 | 95 | 0 | 15 | 1 | 0 |
-| last180d | 2026-06-02 | 50 | 204 | 0 | 64 | 2 | 0 |
-| 360d | 2025-12-04 | 54 | 234 | 0 | 88 | 2 | 0 |
-| last720d | 2024-12-09 | 64 | 277 | 0 | 140 | 2 | 566 |
+| 30d | 2026-10-31 | 7 | 40 | 1 | 7 | 1 | 44 |
+| last60d | 2026-10-01 | 9 | 71 | 1 | 12 | 1 | 102 |
+| 90d | 2026-09-01 | 15 | 98 | 1 | 15 | 1 | 136 |
+| last180d | 2026-06-03 | 50 | 209 | 1 | 64 | 2 | 382 |
+| 360d | 2025-12-05 | 54 | 239 | 1 | 88 | 2 | 417 |
+| last720d | 2024-12-10 | 64 | 282 | 1 | 139 | 2 | 571 |
 
 ## Release 资产
 
@@ -104,18 +104,6 @@ x install croc
 | [croc_v11.6.7_Windows-64bit.zip](https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Windows-64bit.zip) | 12.5 MiB | `native/win/x64` |
 | [croc_v11.6.7_Windows-ARM64.zip](https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Windows-ARM64.zip) | 10.9 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/croc) 上共有 **84** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**68** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `11.6.7` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `11.6.6` | ⚠️ outdated |
-| Void | `10.4.14` | ⚠️ outdated |
-| Alpine edge | `11.5.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 croc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `croc` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -125,4 +113,4 @@ croc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:22:09Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:32:49Z._
