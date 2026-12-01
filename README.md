@@ -14,11 +14,11 @@ x install croc
 
 ## Code insight
 
-Total: **97,492** lines of code across **365** files in the top 5 languages.
+Total: **97,711** lines of code across **366** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 54,099 | 2,621 | 4,901 | 251 |
+| Go | 54,318 | 2,630 | 4,913 | 252 |
 | TypeScript | 15,486 | 102 | 831 | 71 |
 | Json | 14,757 | 0 | 0 | 22 |
 | Tsx | 5,446 | 12 | 335 | 20 |
@@ -26,11 +26,11 @@ Total: **97,492** lines of code across **365** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.3 / 10**
+Overall score: **5.5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/21 approved changesets -- score normalized to 1
+- **Code-Review** (4/10) — Found 13/30 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v11.6.7` (2026-11-26)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 41,082 · **Forks**: 1,667 · **Open issues**: 644 · **Contributors**: 158
+- **Stars**: 41,091 · **Forks**: 1,669 · **Open issues**: 644 · **Contributors**: 159
 
 ## Totals (cumulative)
 
-- **Releases**: 234 · **Merged PRs**: 508 · **Open PRs**: 1 · **Closed issues**: 642 · **Open issues**: 2 · **Commits**: 2620
+- **Releases**: 234 · **Merged PRs**: 512 · **Open PRs**: 3 · **Closed issues**: 642 · **Open issues**: 2 · **Commits**: 2624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 7 | 40 | 1 | 7 | 1 | 44 |
-| last60d | 2026-10-01 | 9 | 71 | 1 | 12 | 1 | 102 |
-| 90d | 2026-09-01 | 15 | 98 | 1 | 15 | 1 | 136 |
-| last180d | 2026-06-03 | 50 | 209 | 1 | 64 | 2 | 382 |
-| 360d | 2025-12-05 | 54 | 239 | 1 | 88 | 2 | 417 |
-| last720d | 2024-12-10 | 64 | 282 | 1 | 139 | 2 | 571 |
+| 30d | 2026-11-01 | 7 | 40 | 3 | 6 | 1 | 48 |
+| last60d | 2026-10-02 | 9 | 73 | 3 | 12 | 1 | 106 |
+| 90d | 2026-09-02 | 15 | 102 | 3 | 15 | 1 | 140 |
+| last180d | 2026-06-04 | 50 | 211 | 3 | 63 | 2 | 386 |
+| 360d | 2025-12-06 | 54 | 243 | 3 | 88 | 2 | 421 |
+| last720d | 2024-12-11 | 64 | 286 | 3 | 138 | 2 | 575 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:32:48Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:02:57Z._
