@@ -1,74 +1,17 @@
-- repo: homebrew
-  srcname: croc
+- repo: chocolatey
+  binname: croc
   visiblename: croc
-  version: HEAD
+  version: 11.6.7
   origversion: null
-  status: rolling
-  summary: Securely send things from one computer to another
-- repo: parabola
-  subrepo: extra
-  srcname: croc
-  binname: croc
-  visiblename: croc
-  version: 11.6.4
-  origversion: 1:11.6.4-1
   status: outdated
-  summary: Easily and securely send things from one computer to another.
-  licenses:
-    - MIT
-- repo: pclinuxos
-  srcname: croc
-  visiblename: croc
-  version: 10.2.5
-  origversion: 10.2.5-1pclos2025
-  status: outdated
-  summary: Command line file transfer program
-  categories:
-    - Networking/File transfer
-- repo: pkgsrc_2026_2
-  srcname: net/croc
-  binname: croc
-  visiblename: net/croc
-  version: 9.6.14
-  origversion: 9.6.14nb21
-  status: outdated
-  summary: Fast, simple, and secure file transfer between any two computers
-  maintainers:
-    - charlotte@netbsd.org
-  categories:
-    - net
-- repo: pkgsrc_2026_3
-  srcname: net/croc
-  binname: croc
-  visiblename: net/croc
-  version: 11.3.2
-  origversion: 11.3.2nb4
-  status: outdated
-  summary: Fast, simple, and secure file transfer between any two computers
-  maintainers:
-    - drixter@e-utp.net
-  categories:
-    - net
+  summary: "Easily and securely send things from one computer to another \U0001F40A \U0001F4E6"
 - repo: aerynos
   srcname: croc
   visiblename: croc
-  version: 11.6.5
+  version: 11.6.7
   origversion: null
   status: outdated
   summary: Securely transfer files and folders between any two computers
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: croc
-  binname: croc
-  visiblename: croc
-  version: 9.6.1
-  origversion: 9.6.1-r5
-  status: outdated
-  summary: Easily and securely send things from one computer to another
-  maintainers:
-    - aklitzing@gmail.com
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -279,19 +222,6 @@
     - aklitzing@gmail.com
   licenses:
     - MIT
-- repo: t2
-  srcname: croc
-  visiblename: croc
-  version: 11.6.6
-  origversion: null
-  status: outdated
-  summary: Easily and securely send things from one computer to another
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - MIT
-  categories:
-    - extra/base
 - repo: alpine_3_23
   subrepo: community
   srcname: croc
@@ -497,8 +427,8 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.7
-  origversion: 1:11.6.7-1
+  version: 11.6.8
+  origversion: 1:11.6.8-1
   status: newest
   summary: Easily and securely send things from one computer to another.
   licenses:
@@ -570,31 +500,6 @@
   summary: File transfer tool (zsh completions)
   licenses:
     - MIT
-- repo: chocolatey
-  binname: croc
-  visiblename: croc
-  version: 11.6.6
-  origversion: null
-  status: outdated
-  summary: "Easily and securely send things from one computer to another \U0001F40A \U0001F4E6"
-- repo: fedora_39
-  subrepo: release
-  srcname: golang-github-schollz-croc
-  binnames:
-    - croc
-    - golang-github-schollz-croc-devel
-    - compat-golang-github-schollz-croc-9-devel
-    - golang-github-schollz-croc-debuginfo
-    - golang-github-schollz-croc-debugsource
-  visiblename: golang-github-schollz-croc
-  version: 9.6.4
-  origversion: 9.6.4-2.fc39
-  status: outdated
-  summary: Easily and securely send things from one computer to another
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: golang-github-schollz-croc
@@ -689,7 +594,7 @@
   srcname: net/croc
   binname: croc
   visiblename: net/croc
-  version: 11.6.7
+  version: 11.6.8
   origversion: null
   status: newest
   summary: Tool to simply and securely transfer files and folders
@@ -708,9 +613,16 @@
 - repo: homebrew
   srcname: croc
   visiblename: croc
-  version: 11.6.7
+  version: 11.6.8
   origversion: null
   status: newest
+  summary: Securely send things from one computer to another
+- repo: homebrew
+  srcname: croc
+  visiblename: croc
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Securely send things from one computer to another
 - repo: liguros_stable
   srcname: net-misc/croc
@@ -769,7 +681,7 @@
   visiblename: croc
   version: 11.6.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Easily and securely send things from one computer to another
   maintainers:
     - herbygillot@github
@@ -795,7 +707,7 @@
   visiblename: croc
   version: 11.6.7
   origversion: 1:11.6.7-1
-  status: newest
+  status: outdated
   summary: Easily and securely send things from one computer to another.
   licenses:
     - MIT
@@ -804,8 +716,8 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.7
-  origversion: 1:11.6.7-1
+  version: 11.6.8
+  origversion: 1:11.6.8-1
   status: newest
   summary: Easily and securely send things from one computer to another.
   licenses:
@@ -816,7 +728,7 @@
   visiblename: mingw-w64-clang-x86_64-croc
   version: 11.6.7
   origversion: 11.6.7-1
-  status: newest
+  status: outdated
   summary: Easily and securely send things from one computer to another. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -826,7 +738,7 @@
   visiblename: mingw-w64-clang-aarch64-croc
   version: 11.6.7
   origversion: 11.6.7-1
-  status: newest
+  status: outdated
   summary: Easily and securely send things from one computer to another. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -836,7 +748,7 @@
   visiblename: mingw-w64-ucrt-x86_64-croc
   version: 11.6.7
   origversion: 11.6.7-1
-  status: newest
+  status: outdated
   summary: Easily and securely send things from one computer to another. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -904,6 +816,19 @@
     - aleksandar@nesovic.dev
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: croc
+  visiblename: croc
+  version: 11.6.5
+  origversion: null
+  status: outdated
+  summary: Easily and securely send things from one computer to another
+  maintainers:
+    - eduardo@eduardoquiros.com
+    - xiaoyin_c@qq.com
+    - aleksandar@nesovic.dev
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: croc
   visiblename: croc
@@ -956,6 +881,39 @@
     - jelonek.jonas@gmail.com
   categories:
     - net
+- repo: pclinuxos
+  srcname: croc
+  visiblename: croc
+  version: 10.2.5
+  origversion: 10.2.5-1pclos2025
+  status: outdated
+  summary: Command line file transfer program
+  categories:
+    - Networking/File transfer
+- repo: pkgsrc_2026_2
+  srcname: net/croc
+  binname: croc
+  visiblename: net/croc
+  version: 9.6.14
+  origversion: 9.6.14nb21
+  status: outdated
+  summary: Fast, simple, and secure file transfer between any two computers
+  maintainers:
+    - charlotte@netbsd.org
+  categories:
+    - net
+- repo: pkgsrc_2026_3
+  srcname: net/croc
+  binname: croc
+  visiblename: net/croc
+  version: 11.3.2
+  origversion: 11.3.2nb4
+  status: outdated
+  summary: Fast, simple, and secure file transfer between any two computers
+  maintainers:
+    - drixter@e-utp.net
+  categories:
+    - net
 - repo: pkgsrc_current
   srcname: net/croc
   binname: croc
@@ -972,7 +930,7 @@
   subrepo: main
   binname: croc
   visiblename: croc
-  version: 11.6.7
+  version: 11.6.8
   origversion: null
   status: newest
   licenses:
@@ -1019,9 +977,9 @@
   srcname: bin/croc
   binname: bin/croc
   visiblename: bin/croc
-  version: 11.6.6
+  version: 11.6.8
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -1030,19 +988,32 @@
   srcname: bin/croc
   binname: bin/croc
   visiblename: bin/croc
-  version: 11.6.7
+  version: 11.6.8
   origversion: null
   status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: t2
+  srcname: croc
+  visiblename: croc
+  version: 11.6.8
+  origversion: null
+  status: newest
+  summary: Easily and securely send things from one computer to another
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - MIT
+  categories:
+    - extra/base
 - repo: termux
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.7
-  origversion: 1:11.6.7
+  version: 11.6.8
+  origversion: 1:11.6.8
   status: newest
   summary: Easily and securely send things from one computer to another
   maintainers:
