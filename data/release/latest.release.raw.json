@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8861422,
       "digest": "sha256:64eecb5ea8abf4999879c15b02dd11d624e0590c9e6062b71fff7409ecab39e3",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-02T10:43:04Z",
       "updated_at": "2026-12-02T10:43:05Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc-11.6.8-1.aarch64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9304614,
       "digest": "sha256:bf84ea819c1ae51066e2a2679e4a889376378d476209463f4f303a6322d3f9d3",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-02T10:43:04Z",
       "updated_at": "2026-12-02T10:43:05Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc-11.6.8-1.armv5tel.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9359688,
       "digest": "sha256:36852a7ed2ccc54c52d4a4eaf412604c6a3f46fd10a6c9a9e21879a363a0c28b",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-02T10:43:05Z",
       "updated_at": "2026-12-02T10:43:05Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc-11.6.8-1.i386.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9209498,
       "digest": "sha256:743985c3e3cb99aba7713bae04a8ab03b33962b970cd3451124d34911694c649",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-02T10:43:05Z",
       "updated_at": "2026-12-02T10:43:06Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc-11.6.8-1.riscv64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9738206,
       "digest": "sha256:89fa628823d45ae9e1e7fbacc4868ca2568c624350a56ef525a1384029aad15e",
-      "download_count": 24,
+      "download_count": 29,
       "created_at": "2026-12-02T10:43:05Z",
       "updated_at": "2026-12-02T10:43:06Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc-11.6.8-1.x86_64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8249624,
       "digest": "sha256:50fa236aad16a9b74b24297e6bcfd30918f8f8c31cb745a186a2fd813bde665c",
-      "download_count": 42,
+      "download_count": 50,
       "created_at": "2026-12-02T10:42:58Z",
       "updated_at": "2026-12-02T10:42:59Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc-web_v11.6.8_Linux-amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9734254,
       "digest": "sha256:cf681d20928e90d33cfe0265939441756952126babd0f8080fb96becaaddb209",
-      "download_count": 91,
+      "download_count": 105,
       "created_at": "2026-12-02T10:43:03Z",
       "updated_at": "2026-12-02T10:43:03Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_11.6.8-1_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8852790,
       "digest": "sha256:a4f30dd56d63eed23b70e942b3e24cf3d328702fc4458c9a477ed50e84f54a92",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-12-02T10:43:03Z",
       "updated_at": "2026-12-02T10:43:04Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_11.6.8-1_arm64.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 3159,
       "digest": "sha256:109b8679b587f619cfece8ff645f96637d668436291a680959a21838cc1e71bb",
-      "download_count": 585,
+      "download_count": 935,
       "created_at": "2026-12-02T10:43:05Z",
       "updated_at": "2026-12-02T10:43:05Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_checksums.txt"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 12433731,
       "digest": "sha256:31b54648fcbda203f793f0defe63816e4e1aba9b9229b3ebeb0493ac98ec74c5",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-02T10:42:59Z",
       "updated_at": "2026-12-02T10:43:00Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_FreeBSD-64bit.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 12403496,
       "digest": "sha256:204c969f43641e582e9d47a999c6b4e4bbbb8d5bbb91ba8a0aa2ad871eacb856",
-      "download_count": 42,
+      "download_count": 62,
       "created_at": "2026-12-02T10:42:59Z",
       "updated_at": "2026-12-02T10:43:00Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Linux-32bit.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 12802666,
       "digest": "sha256:ab96cb22cf344a1d317c8a3c32fd8693d622c76ac535a167a450c6a0f0800f8d",
-      "download_count": 942,
+      "download_count": 1647,
       "created_at": "2026-12-02T10:42:59Z",
       "updated_at": "2026-12-02T10:43:00Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Linux-64bit.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 12230567,
       "digest": "sha256:b39a0e7ec3c3a315ce389cf8cda17f01351716a2b8cb03e03e20eef1b4aa43b4",
-      "download_count": 15,
+      "download_count": 20,
       "created_at": "2026-12-02T10:42:59Z",
       "updated_at": "2026-12-02T10:43:00Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Linux-ARM.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 11551472,
       "digest": "sha256:799d17de29bdaddc69743a0fcd0b676849f88dc15817c2a6c5bfa5bc20cce13b",
-      "download_count": 145,
+      "download_count": 249,
       "created_at": "2026-12-02T10:43:00Z",
       "updated_at": "2026-12-02T10:43:01Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Linux-ARM64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 12269448,
       "digest": "sha256:8ec608da3d3e6c00833556d5f20875cec5c1199dc4706592803a5dc5e181c57b",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-02T10:43:00Z",
       "updated_at": "2026-12-02T10:43:01Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Linux-ARMv5.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 12039505,
       "digest": "sha256:6875e48863e70b2b5f0c32466f4f6d163f844fe58a265655d0916c87cf53d80b",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-02T10:43:00Z",
       "updated_at": "2026-12-02T10:43:01Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Linux-RISCV64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 12724312,
       "digest": "sha256:69387d39983c7f7b57f867fa580542396460c2564ef4a4334a6848d34c7def67",
-      "download_count": 63,
+      "download_count": 97,
       "created_at": "2026-12-02T10:43:02Z",
       "updated_at": "2026-12-02T10:43:03Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_macOS-64bit.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 11735650,
       "digest": "sha256:3990a2d3677dd981e55dc7523b1837601b1f3376f4aa84627e96fe92b65a4c6d",
-      "download_count": 117,
+      "download_count": 203,
       "created_at": "2026-12-02T10:43:02Z",
       "updated_at": "2026-12-02T10:43:02Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_macOS-ARM64.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 7231557,
       "digest": "sha256:5b60251f07c0c34a4d854a8bc1133482cbab61d9dcdf6ca61db6717793f8eafa",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-02T10:43:00Z",
       "updated_at": "2026-12-02T10:43:01Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_NetBSD-32bit.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 12418235,
       "digest": "sha256:0d5600c71a3a1b6e446e4ecc32942e4a2bff1aba96755308f6b395951f7e13c0",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-02T10:43:01Z",
       "updated_at": "2026-12-02T10:43:02Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_OpenBSD-64bit.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 13845231,
       "digest": "sha256:db71766cfa61971fafbada222d2a8b4f81cb210a49c20acb4f95df8e7b6c1466",
-      "download_count": 39,
+      "download_count": 50,
       "created_at": "2026-12-02T10:43:02Z",
       "updated_at": "2026-12-02T10:43:03Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_src.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 12685260,
       "digest": "sha256:f3e594476ad683537f7764098badb4c2f758207763fb56f4f9687798c22ee609",
-      "download_count": 107,
+      "download_count": 141,
       "created_at": "2026-12-02T10:42:58Z",
       "updated_at": "2026-12-02T10:42:59Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-32bit.zip"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 13120017,
       "digest": "sha256:7611dcb49ee356181ff5bcbb5d41d15467f705b71abb556f365830cfed1f5f42",
-      "download_count": 1109,
+      "download_count": 1616,
       "created_at": "2026-12-02T10:42:58Z",
       "updated_at": "2026-12-02T10:42:59Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-64bit.zip"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 11496284,
       "digest": "sha256:028c02fc584589f1ea8bf5a1823dbee5e76ab76a9b111f3a5d7bf176e2237f90",
-      "download_count": 67,
+      "download_count": 97,
       "created_at": "2026-12-02T10:42:58Z",
       "updated_at": "2026-12-02T10:42:59Z",
       "browser_download_url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-ARM64.zip"
