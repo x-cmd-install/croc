@@ -14,12 +14,12 @@ x install croc
 
 ## Code insight
 
-Total: **97,924** lines of code across **367** files in the top 5 languages.
+Total: **98,104** lines of code across **368** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 54,531 | 2,635 | 4,926 | 253 |
-| TypeScript | 15,486 | 102 | 831 | 71 |
+| Go | 54,628 | 2,639 | 4,928 | 253 |
+| TypeScript | 15,569 | 108 | 835 | 72 |
 | Json | 14,757 | 0 | 0 | 22 |
 | Tsx | 5,446 | 12 | 335 | 20 |
 | Css | 3,930 | 0 | 711 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v11.6.8` (2026-12-02)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 41,103 · **Forks**: 1,676 · **Open issues**: 644 · **Contributors**: 161
+- **Stars**: 41,109 · **Forks**: 1,676 · **Open issues**: 644 · **Contributors**: 162
 
 ## Totals (cumulative)
 
-- **Releases**: 235 · **Merged PRs**: 519 · **Open PRs**: 0 · **Closed issues**: 643 · **Open issues**: 1 · **Commits**: 2636
+- **Releases**: 235 · **Merged PRs**: 521 · **Open PRs**: 1 · **Closed issues**: 643 · **Open issues**: 1 · **Commits**: 2639
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 5 | 41 | 0 | 6 | 0 | 59 |
-| last60d | 2026-10-05 | 10 | 80 | 0 | 13 | 0 | 117 |
-| 90d | 2026-09-05 | 15 | 106 | 0 | 16 | 0 | 151 |
-| last180d | 2026-06-07 | 51 | 217 | 0 | 64 | 1 | 397 |
-| 360d | 2025-12-09 | 55 | 250 | 0 | 89 | 1 | 432 |
-| last720d | 2024-12-14 | 65 | 293 | 0 | 139 | 1 | 587 |
+| 30d | 2026-11-05 | 5 | 43 | 1 | 6 | 0 | 62 |
+| last60d | 2026-10-06 | 10 | 82 | 1 | 13 | 0 | 120 |
+| 90d | 2026-09-06 | 15 | 107 | 1 | 16 | 0 | 154 |
+| last180d | 2026-06-08 | 51 | 219 | 1 | 63 | 1 | 400 |
+| 360d | 2025-12-10 | 55 | 251 | 1 | 89 | 1 | 435 |
+| last720d | 2024-12-15 | 65 | 295 | 1 | 139 | 1 | 590 |
 
 ## Release assets
 
@@ -104,18 +104,6 @@ Lowest-scoring checks:
 | [croc_v11.6.8_Windows-64bit.zip](https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-64bit.zip) | 12.5 MiB | `native/win/x64` |
 | [croc_v11.6.8_Windows-ARM64.zip](https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-ARM64.zip) | 11.0 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **82** distros on [repology.org](https://repology.org/project/croc). **9** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `11.6.8` | ✅ latest |
-| Homebrew | `11.6.8` | ✅ latest |
-| Nix unstable | `11.6.6` | ⚠️ outdated |
-| Void | `10.4.14` | ⚠️ outdated |
-| Alpine edge | `11.5.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `croc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -125,4 +113,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:10:35Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:38:28Z._
