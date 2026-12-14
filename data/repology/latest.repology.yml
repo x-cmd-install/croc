@@ -1,16 +1,42 @@
 - repo: chocolatey
   binname: croc
   visiblename: croc
-  version: 11.6.7
+  version: 11.7.2
+  origversion: null
+  status: newest
+  summary: "Easily and securely send things from one computer to another \U0001F40A \U0001F4E6"
+- repo: nix_stable_25_05
+  srcname: croc
+  visiblename: croc
+  version: 10.2.2
   origversion: null
   status: outdated
-  summary: "Easily and securely send things from one computer to another \U0001F40A \U0001F4E6"
+  summary: Easily and securely send things from one computer to another
+  maintainers:
+    - eduardo@eduardoquiros.com
+    - sandro.jaeckel@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: croc
+  visiblename: croc
+  version: 10.3.1
+  origversion: null
+  status: outdated
+  summary: Easily and securely send things from one computer to another
+  maintainers:
+    - eduardo@eduardoquiros.com
+    - sandro.jaeckel@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: croc
   visiblename: croc
-  version: 11.6.7
+  version: 11.7.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Securely transfer files and folders between any two computers
   licenses:
     - MIT
@@ -222,6 +248,17 @@
     - aklitzing@gmail.com
   licenses:
     - MIT
+- repo: chimera
+  subrepo: user
+  srcname: croc
+  binname: croc
+  visiblename: croc
+  version: 11.5.5
+  origversion: 11.5.5-r1
+  status: outdated
+  summary: File transfer tool
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: croc
@@ -259,6 +296,17 @@
   summary: Zsh completions for croc
   maintainers:
     - aklitzing@gmail.com
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: croc
+  binname: croc-zshcomp
+  visiblename: croc-zshcomp
+  version: 11.5.5
+  origversion: 11.5.5-r1
+  status: outdated
+  summary: File transfer tool (zsh completions)
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -307,6 +355,82 @@
   visiblename: croc-zsh-completion
   version: 10.2.2
   origversion: 10.2.2-r12
+  status: outdated
+  summary: Zsh completions for croc
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: croc
+  binname: croc
+  visiblename: croc
+  version: 11.5.4
+  origversion: 11.5.4-r1
+  status: outdated
+  summary: Easily and securely send things from one computer to another
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: croc
+  binname: croc-bash-completion
+  visiblename: croc-bash-completion
+  version: 11.5.4
+  origversion: 11.5.4-r1
+  status: outdated
+  summary: Bash completions for croc
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: croc
+  binname: croc-doc
+  visiblename: croc-doc
+  version: 11.5.4
+  origversion: 11.5.4-r1
+  status: outdated
+  summary: Easily and securely send things from one computer to another (documentation)
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: croc
+  binname: croc-bashcomp
+  visiblename: croc-bashcomp
+  version: 11.5.5
+  origversion: 11.5.5-r1
+  status: outdated
+  summary: File transfer tool (bash completions)
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: croc
+  binname: croc-fish-completion
+  visiblename: croc-fish-completion
+  version: 11.5.4
+  origversion: 11.5.4-r1
+  status: outdated
+  summary: Fish completions for croc
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: croc
+  binname: croc-zsh-completion
+  visiblename: croc-zsh-completion
+  version: 11.5.4
+  origversion: 11.5.4-r1
   status: outdated
   summary: Zsh completions for croc
   maintainers:
@@ -427,8 +551,8 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.8
-  origversion: 1:11.6.8-1
+  version: 11.7.2
+  origversion: 1:11.7.2-1
   status: newest
   summary: Easily and securely send things from one computer to another.
   licenses:
@@ -443,28 +567,6 @@
   summary: Easily and securely send things from one computer to another
   maintainers:
     - chocobo1@aur
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: croc
-  binname: croc
-  visiblename: croc
-  version: 11.5.5
-  origversion: 11.5.5-r1
-  status: outdated
-  summary: File transfer tool
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: croc
-  binname: croc-bashcomp
-  visiblename: croc-bashcomp
-  version: 11.5.5
-  origversion: 11.5.5-r1
-  status: outdated
-  summary: File transfer tool (bash completions)
   licenses:
     - MIT
 - repo: chimera
@@ -487,17 +589,6 @@
   origversion: 11.5.5-r1
   status: outdated
   summary: File transfer tool (manual pages)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: croc
-  binname: croc-zshcomp
-  visiblename: croc-zshcomp
-  version: 11.5.5
-  origversion: 11.5.5-r1
-  status: outdated
-  summary: File transfer tool (zsh completions)
   licenses:
     - MIT
 - repo: fedora_40
@@ -594,8 +685,8 @@
   srcname: net/croc
   binname: croc
   visiblename: net/croc
-  version: 11.6.8
-  origversion: null
+  version: 11.7.2
+  origversion: 11.7.2_1
   status: newest
   summary: Tool to simply and securely transfer files and folders
   maintainers:
@@ -613,7 +704,7 @@
 - repo: homebrew
   srcname: croc
   visiblename: croc
-  version: 11.6.8
+  version: 11.7.2
   origversion: null
   status: newest
   summary: Securely send things from one computer to another
@@ -679,9 +770,9 @@
   srcname: net/croc
   binname: croc
   visiblename: croc
-  version: 11.6.7
+  version: 11.7.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Easily and securely send things from one computer to another
   maintainers:
     - herbygillot@github
@@ -705,8 +796,8 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.7
-  origversion: 1:11.6.7-1
+  version: 11.6.9
+  origversion: 1:11.6.9-1
   status: outdated
   summary: Easily and securely send things from one computer to another.
   licenses:
@@ -716,8 +807,8 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.8
-  origversion: 1:11.6.8-1
+  version: 11.7.2
+  origversion: 1:11.7.2-1
   status: newest
   summary: Easily and securely send things from one computer to another.
   licenses:
@@ -726,9 +817,9 @@
   srcname: mingw-w64-croc
   binname: mingw-w64-clang-x86_64-croc
   visiblename: mingw-w64-clang-x86_64-croc
-  version: 11.6.7
-  origversion: 11.6.7-1
-  status: outdated
+  version: 11.7.2
+  origversion: 11.7.2-1
+  status: newest
   summary: Easily and securely send things from one computer to another. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -736,9 +827,9 @@
   srcname: mingw-w64-croc
   binname: mingw-w64-clang-aarch64-croc
   visiblename: mingw-w64-clang-aarch64-croc
-  version: 11.6.7
-  origversion: 11.6.7-1
-  status: outdated
+  version: 11.7.2
+  origversion: 11.7.2-1
+  status: newest
   summary: Easily and securely send things from one computer to another. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -746,9 +837,9 @@
   srcname: mingw-w64-croc
   binname: mingw-w64-ucrt-x86_64-croc
   visiblename: mingw-w64-ucrt-x86_64-croc
-  version: 11.6.7
-  origversion: 11.6.7-1
-  status: outdated
+  version: 11.7.2
+  origversion: 11.7.2-1
+  status: newest
   summary: Easily and securely send things from one computer to another. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -775,32 +866,6 @@
   maintainers:
     - eduardo@eduardoquiros.com
     - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: croc
-  visiblename: croc
-  version: 10.2.2
-  origversion: null
-  status: outdated
-  summary: Easily and securely send things from one computer to another
-  maintainers:
-    - eduardo@eduardoquiros.com
-    - sandro.jaeckel@gmail.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: croc
-  visiblename: croc
-  version: 10.3.1
-  origversion: null
-  status: outdated
-  summary: Easily and securely send things from one computer to another
-  maintainers:
-    - eduardo@eduardoquiros.com
-    - sandro.jaeckel@gmail.com
-    - xiaoyin_c@qq.com
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -832,7 +897,7 @@
 - repo: nix_unstable
   srcname: croc
   visiblename: croc
-  version: 11.6.6
+  version: 11.6.8
   origversion: null
   status: outdated
   summary: Easily and securely send things from one computer to another
@@ -862,7 +927,7 @@
     - croc-debugsource
   visiblename: croc
   version: 10.1.1
-  origversion: 10.1.1-1.73
+  origversion: 10.1.1-1.74
   status: outdated
   summary: Easily and securely send things from one computer to another
   licenses:
@@ -907,7 +972,7 @@
   binname: croc
   visiblename: net/croc
   version: 11.3.2
-  origversion: 11.3.2nb4
+  origversion: 11.3.2nb5
   status: outdated
   summary: Fast, simple, and secure file transfer between any two computers
   maintainers:
@@ -919,7 +984,7 @@
   binname: croc
   visiblename: net/croc
   version: 11.3.2
-  origversion: 11.3.2nb5
+  origversion: 11.3.2nb6
   status: outdated
   summary: Fast, simple, and secure file transfer between any two computers
   maintainers:
@@ -930,7 +995,7 @@
   subrepo: main
   binname: croc
   visiblename: croc
-  version: 11.6.8
+  version: 11.7.2
   origversion: null
   status: newest
   licenses:
@@ -977,7 +1042,7 @@
   srcname: bin/croc
   binname: bin/croc
   visiblename: bin/croc
-  version: 11.6.8
+  version: 11.7.2
   origversion: null
   status: newest
   maintainers:
@@ -988,7 +1053,7 @@
   srcname: bin/croc
   binname: bin/croc
   visiblename: bin/croc
-  version: 11.6.8
+  version: 11.7.2
   origversion: null
   status: newest
   maintainers:
@@ -998,7 +1063,7 @@
 - repo: t2
   srcname: croc
   visiblename: croc
-  version: 11.6.8
+  version: 11.7.2
   origversion: null
   status: newest
   summary: Easily and securely send things from one computer to another
@@ -1012,8 +1077,8 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 11.6.8
-  origversion: 1:11.6.8
+  version: 11.7.2
+  origversion: 1:11.7.2
   status: newest
   summary: Easily and securely send things from one computer to another
   maintainers:
@@ -1023,9 +1088,9 @@
   srcname: croc
   binname: croc
   visiblename: croc
-  version: 10.4.14
-  origversion: 10.4.14_2
-  status: outdated
+  version: 11.7.2
+  origversion: 11.7.2_1
+  status: newest
   summary: Easily and securely send things from one computer to another
   maintainers:
     - orphan@voidlinux.org
