@@ -14,13 +14,13 @@ x install croc
 
 ## Code insight
 
-Total: **127,453** lines of code across **412** files in the top 5 languages.
+Total: **128,377** lines of code across **419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 58,524 | 2,758 | 5,142 | 281 |
+| Go | 59,202 | 2,792 | 5,192 | 287 |
 | Json | 34,153 | 0 | 0 | 26 |
-| TypeScript | 17,519 | 127 | 860 | 81 |
+| TypeScript | 17,765 | 137 | 876 | 82 |
 | Tsx | 5,691 | 11 | 365 | 23 |
 | Css | 3,933 | 0 | 708 | 1 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v11.7.3` (2026-12-14)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 41,177 · **Forks**: 1,681 · **Open issues**: 644 · **Contributors**: 164
+- **Stars**: 41,179 · **Forks**: 1,685 · **Open issues**: 646 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 240 · **Merged PRs**: 541 · **Open PRs**: 1 · **Closed issues**: 643 · **Open issues**: 1 · **Commits**: 2677
+- **Releases**: 240 · **Merged PRs**: 550 · **Open PRs**: 1 · **Closed issues**: 645 · **Open issues**: 1 · **Commits**: 2690
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 8 | 52 | 1 | 3 | 0 | 73 |
-| last60d | 2026-10-16 | 15 | 92 | 1 | 11 | 0 | 136 |
-| 90d | 2026-09-16 | 16 | 112 | 1 | 13 | 0 | 166 |
-| last180d | 2026-06-18 | 56 | 239 | 1 | 60 | 1 | 436 |
-| 360d | 2025-12-20 | 60 | 265 | 1 | 85 | 1 | 462 |
-| last720d | 2024-12-25 | 70 | 315 | 1 | 137 | 1 | 628 |
+| 30d | 2026-11-16 | 8 | 60 | 1 | 5 | 0 | 85 |
+| last60d | 2026-10-17 | 15 | 96 | 1 | 13 | 0 | 148 |
+| 90d | 2026-09-17 | 16 | 121 | 1 | 15 | 0 | 178 |
+| last180d | 2026-06-19 | 56 | 248 | 1 | 62 | 1 | 448 |
+| 360d | 2025-12-21 | 60 | 274 | 1 | 87 | 1 | 474 |
+| last720d | 2024-12-26 | 70 | 324 | 1 | 139 | 1 | 641 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:07:35Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:27:16Z._
