@@ -14,11 +14,11 @@ x install croc
 
 ## Code insight
 
-Total: **128,377** lines of code across **419** files in the top 5 languages.
+Total: **128,529** lines of code across **420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 59,202 | 2,792 | 5,192 | 287 |
+| Go | 59,354 | 2,797 | 5,211 | 288 |
 | Json | 34,153 | 0 | 0 | 26 |
 | TypeScript | 17,765 | 137 | 876 | 82 |
 | Tsx | 5,691 | 11 | 365 | 23 |
@@ -42,67 +42,67 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v11.7.3` (2026-12-14)
+- **Latest**: `v11.7.4` (2026-12-16)
 - **Last commit**: 2026-12-16
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 41,179 · **Forks**: 1,685 · **Open issues**: 646 · **Contributors**: 166
+- **Stars**: 41,187 · **Forks**: 1,686 · **Open issues**: 646 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 240 · **Merged PRs**: 550 · **Open PRs**: 1 · **Closed issues**: 645 · **Open issues**: 1 · **Commits**: 2690
+- **Releases**: 241 · **Merged PRs**: 551 · **Open PRs**: 1 · **Closed issues**: 645 · **Open issues**: 1 · **Commits**: 2693
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 8 | 60 | 1 | 5 | 0 | 85 |
-| last60d | 2026-10-17 | 15 | 96 | 1 | 13 | 0 | 148 |
-| 90d | 2026-09-17 | 16 | 121 | 1 | 15 | 0 | 178 |
-| last180d | 2026-06-19 | 56 | 248 | 1 | 62 | 1 | 448 |
-| 360d | 2025-12-21 | 60 | 274 | 1 | 87 | 1 | 474 |
-| last720d | 2024-12-26 | 70 | 324 | 1 | 139 | 1 | 641 |
+| 30d | 2026-11-17 | 9 | 61 | 1 | 4 | 0 | 88 |
+| last60d | 2026-10-18 | 16 | 97 | 1 | 13 | 0 | 151 |
+| 90d | 2026-09-18 | 17 | 121 | 1 | 15 | 0 | 181 |
+| last180d | 2026-06-20 | 57 | 249 | 1 | 62 | 1 | 451 |
+| 360d | 2025-12-22 | 61 | 275 | 1 | 87 | 1 | 477 |
+| last720d | 2024-12-27 | 71 | 325 | 1 | 139 | 1 | 644 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [croc-11.7.3-1.aarch64.rpm](https://github.com/schollz/croc/releases/download/v11.7.3/croc-11.7.3-1.aarch64.rpm) | 8.7 MiB | `runtime/rpm/aarch64` |
-| [croc-11.7.3-1.armv5tel.rpm](https://github.com/schollz/croc/releases/download/v11.7.3/croc-11.7.3-1.armv5tel.rpm) | 9.2 MiB | `other` |
-| [croc-11.7.3-1.armv7hl.rpm](https://github.com/schollz/croc/releases/download/v11.7.3/croc-11.7.3-1.armv7hl.rpm) | 9.2 MiB | `runtime/rpm/armv7hl` |
-| [croc-11.7.3-1.i386.rpm](https://github.com/schollz/croc/releases/download/v11.7.3/croc-11.7.3-1.i386.rpm) | 9.3 MiB | `other` |
-| [croc-11.7.3-1.riscv64.rpm](https://github.com/schollz/croc/releases/download/v11.7.3/croc-11.7.3-1.riscv64.rpm) | 9.1 MiB | `other` |
-| [croc-11.7.3-1.x86_64.rpm](https://github.com/schollz/croc/releases/download/v11.7.3/croc-11.7.3-1.x86_64.rpm) | 9.6 MiB | `runtime/rpm/x86_64` |
-| [croc-web_v11.7.3_Linux-amd64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc-web_v11.7.3_Linux-amd64.tar.gz) | 8.6 MiB | `native/linux/x64` |
-| [croc_11.7.3-1_amd64.deb](https://github.com/schollz/croc/releases/download/v11.7.3/croc_11.7.3-1_amd64.deb) | 9.6 MiB | `runtime/deb/amd64` |
-| [croc_11.7.3-1_arm64.deb](https://github.com/schollz/croc/releases/download/v11.7.3/croc_11.7.3-1_arm64.deb) | 8.7 MiB | `runtime/deb/arm64` |
-| [croc_11.7.3-1_armel.deb](https://github.com/schollz/croc/releases/download/v11.7.3/croc_11.7.3-1_armel.deb) | 9.2 MiB | `other` |
-| [croc_11.7.3-1_armhf.deb](https://github.com/schollz/croc/releases/download/v11.7.3/croc_11.7.3-1_armhf.deb) | 9.2 MiB | `runtime/deb/armhf` |
-| [croc_11.7.3-1_i386.deb](https://github.com/schollz/croc/releases/download/v11.7.3/croc_11.7.3-1_i386.deb) | 9.3 MiB | `runtime/deb/i386` |
-| [croc_11.7.3-1_riscv64.deb](https://github.com/schollz/croc/releases/download/v11.7.3/croc_11.7.3-1_riscv64.deb) | 9.1 MiB | `runtime/deb/riscv64` |
-| [croc_v11.7.3_checksums.txt](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_checksums.txt) | 3.1 KiB | `other` |
-| [croc_v11.7.3_DragonFlyBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_DragonFlyBSD-64bit.tar.gz) | 7.3 MiB | `native/unknown` |
-| [croc_v11.7.3_FreeBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_FreeBSD-64bit.tar.gz) | 12.2 MiB | `native/unknown` |
-| [croc_v11.7.3_FreeBSD-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_FreeBSD-ARM64.tar.gz) | 11.0 MiB | `native/linux/arm64` |
-| [croc_v11.7.3_Linux-32bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Linux-32bit.tar.gz) | 12.2 MiB | `native/unknown` |
-| [croc_v11.7.3_Linux-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Linux-64bit.tar.gz) | 12.5 MiB | `native/unknown` |
-| [croc_v11.7.3_Linux-ARM.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Linux-ARM.tar.gz) | 12.0 MiB | `native/linux/arm` |
-| [croc_v11.7.3_Linux-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Linux-ARM64.tar.gz) | 11.3 MiB | `native/linux/arm64` |
-| [croc_v11.7.3_Linux-ARMv5.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Linux-ARMv5.tar.gz) | 12.0 MiB | `native/linux/arm` |
-| [croc_v11.7.3_Linux-RISCV64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Linux-RISCV64.tar.gz) | 11.8 MiB | `native/linux/riscv64` |
-| [croc_v11.7.3_macOS-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_macOS-64bit.tar.gz) | 12.5 MiB | `native/darwin/x64` |
-| [croc_v11.7.3_macOS-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_macOS-ARM64.tar.gz) | 11.5 MiB | `native/darwin/arm64` |
-| [croc_v11.7.3_NetBSD-32bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_NetBSD-32bit.tar.gz) | 7.2 MiB | `native/unknown` |
-| [croc_v11.7.3_NetBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_NetBSD-64bit.tar.gz) | 7.3 MiB | `native/unknown` |
-| [croc_v11.7.3_NetBSD-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_NetBSD-ARM64.tar.gz) | 6.5 MiB | `native/linux/arm64` |
-| [croc_v11.7.3_OpenBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_OpenBSD-64bit.tar.gz) | 12.2 MiB | `native/unknown` |
-| [croc_v11.7.3_OpenBSD-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_OpenBSD-ARM64.tar.gz) | 11.0 MiB | `native/linux/arm64` |
-| [croc_v11.7.3_src.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_src.tar.gz) | 14.5 MiB | `native/unknown` |
-| [croc_v11.7.3_Windows-32bit.zip](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Windows-32bit.zip) | 12.4 MiB | `native/win/x64` |
-| [croc_v11.7.3_Windows-64bit.zip](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Windows-64bit.zip) | 12.8 MiB | `native/win/x64` |
-| [croc_v11.7.3_Windows-ARM64.zip](https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Windows-ARM64.zip) | 11.2 MiB | `native/win/arm64` |
+| [croc-11.7.4-1.aarch64.rpm](https://github.com/schollz/croc/releases/download/v11.7.4/croc-11.7.4-1.aarch64.rpm) | 8.7 MiB | `runtime/rpm/aarch64` |
+| [croc-11.7.4-1.armv5tel.rpm](https://github.com/schollz/croc/releases/download/v11.7.4/croc-11.7.4-1.armv5tel.rpm) | 9.2 MiB | `other` |
+| [croc-11.7.4-1.armv7hl.rpm](https://github.com/schollz/croc/releases/download/v11.7.4/croc-11.7.4-1.armv7hl.rpm) | 9.2 MiB | `runtime/rpm/armv7hl` |
+| [croc-11.7.4-1.i386.rpm](https://github.com/schollz/croc/releases/download/v11.7.4/croc-11.7.4-1.i386.rpm) | 9.3 MiB | `other` |
+| [croc-11.7.4-1.riscv64.rpm](https://github.com/schollz/croc/releases/download/v11.7.4/croc-11.7.4-1.riscv64.rpm) | 9.1 MiB | `other` |
+| [croc-11.7.4-1.x86_64.rpm](https://github.com/schollz/croc/releases/download/v11.7.4/croc-11.7.4-1.x86_64.rpm) | 9.6 MiB | `runtime/rpm/x86_64` |
+| [croc-web_v11.7.4_Linux-amd64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc-web_v11.7.4_Linux-amd64.tar.gz) | 8.6 MiB | `native/linux/x64` |
+| [croc_11.7.4-1_amd64.deb](https://github.com/schollz/croc/releases/download/v11.7.4/croc_11.7.4-1_amd64.deb) | 9.6 MiB | `runtime/deb/amd64` |
+| [croc_11.7.4-1_arm64.deb](https://github.com/schollz/croc/releases/download/v11.7.4/croc_11.7.4-1_arm64.deb) | 8.7 MiB | `runtime/deb/arm64` |
+| [croc_11.7.4-1_armel.deb](https://github.com/schollz/croc/releases/download/v11.7.4/croc_11.7.4-1_armel.deb) | 9.2 MiB | `other` |
+| [croc_11.7.4-1_armhf.deb](https://github.com/schollz/croc/releases/download/v11.7.4/croc_11.7.4-1_armhf.deb) | 9.2 MiB | `runtime/deb/armhf` |
+| [croc_11.7.4-1_i386.deb](https://github.com/schollz/croc/releases/download/v11.7.4/croc_11.7.4-1_i386.deb) | 9.3 MiB | `runtime/deb/i386` |
+| [croc_11.7.4-1_riscv64.deb](https://github.com/schollz/croc/releases/download/v11.7.4/croc_11.7.4-1_riscv64.deb) | 9.1 MiB | `runtime/deb/riscv64` |
+| [croc_v11.7.4_checksums.txt](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_checksums.txt) | 3.1 KiB | `other` |
+| [croc_v11.7.4_DragonFlyBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_DragonFlyBSD-64bit.tar.gz) | 7.3 MiB | `native/unknown` |
+| [croc_v11.7.4_FreeBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_FreeBSD-64bit.tar.gz) | 12.2 MiB | `native/unknown` |
+| [croc_v11.7.4_FreeBSD-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_FreeBSD-ARM64.tar.gz) | 11.0 MiB | `native/linux/arm64` |
+| [croc_v11.7.4_Linux-32bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Linux-32bit.tar.gz) | 12.2 MiB | `native/unknown` |
+| [croc_v11.7.4_Linux-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Linux-64bit.tar.gz) | 12.5 MiB | `native/unknown` |
+| [croc_v11.7.4_Linux-ARM.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Linux-ARM.tar.gz) | 12.0 MiB | `native/linux/arm` |
+| [croc_v11.7.4_Linux-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Linux-ARM64.tar.gz) | 11.3 MiB | `native/linux/arm64` |
+| [croc_v11.7.4_Linux-ARMv5.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Linux-ARMv5.tar.gz) | 12.0 MiB | `native/linux/arm` |
+| [croc_v11.7.4_Linux-RISCV64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Linux-RISCV64.tar.gz) | 11.8 MiB | `native/linux/riscv64` |
+| [croc_v11.7.4_macOS-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_macOS-64bit.tar.gz) | 12.5 MiB | `native/darwin/x64` |
+| [croc_v11.7.4_macOS-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_macOS-ARM64.tar.gz) | 11.5 MiB | `native/darwin/arm64` |
+| [croc_v11.7.4_NetBSD-32bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_NetBSD-32bit.tar.gz) | 7.2 MiB | `native/unknown` |
+| [croc_v11.7.4_NetBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_NetBSD-64bit.tar.gz) | 7.3 MiB | `native/unknown` |
+| [croc_v11.7.4_NetBSD-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_NetBSD-ARM64.tar.gz) | 6.5 MiB | `native/linux/arm64` |
+| [croc_v11.7.4_OpenBSD-64bit.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_OpenBSD-64bit.tar.gz) | 12.2 MiB | `native/unknown` |
+| [croc_v11.7.4_OpenBSD-ARM64.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_OpenBSD-ARM64.tar.gz) | 11.0 MiB | `native/linux/arm64` |
+| [croc_v11.7.4_src.tar.gz](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_src.tar.gz) | 14.5 MiB | `native/unknown` |
+| [croc_v11.7.4_Windows-32bit.zip](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-32bit.zip) | 12.4 MiB | `native/win/x64` |
+| [croc_v11.7.4_Windows-64bit.zip](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-64bit.zip) | 12.8 MiB | `native/win/x64` |
+| [croc_v11.7.4_Windows-ARM64.zip](https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-ARM64.zip) | 11.3 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -113,4 +113,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:27:16Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:42:25Z._
