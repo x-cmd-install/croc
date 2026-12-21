@@ -14,11 +14,11 @@ x install croc
 
 ## Code insight
 
-Total: **128,700** lines of code across **421** files in the top 5 languages.
+Total: **129,283** lines of code across **422** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 59,525 | 2,803 | 5,224 | 289 |
+| Go | 60,108 | 2,796 | 5,254 | 290 |
 | Json | 34,153 | 0 | 0 | 26 |
 | TypeScript | 17,765 | 137 | 876 | 82 |
 | Tsx | 5,691 | 11 | 365 | 23 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v11.7.4` (2026-12-16)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 41,230 · **Forks**: 1,689 · **Open issues**: 646 · **Contributors**: 167
+- **Stars**: 41,234 · **Forks**: 1,689 · **Open issues**: 646 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 241 · **Merged PRs**: 555 · **Open PRs**: 7 · **Closed issues**: 645 · **Open issues**: 1 · **Commits**: 2697
+- **Releases**: 241 · **Merged PRs**: 562 · **Open PRs**: 0 · **Closed issues**: 645 · **Open issues**: 1 · **Commits**: 2704
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 9 | 59 | 7 | 3 | 0 | 92 |
-| last60d | 2026-10-21 | 15 | 94 | 7 | 12 | 0 | 155 |
-| 90d | 2026-09-21 | 17 | 125 | 7 | 15 | 0 | 185 |
-| last180d | 2026-06-23 | 57 | 253 | 7 | 62 | 1 | 455 |
-| 360d | 2025-12-25 | 61 | 277 | 7 | 86 | 1 | 481 |
-| last720d | 2024-12-30 | 71 | 329 | 7 | 138 | 1 | 647 |
+| 30d | 2026-11-21 | 9 | 65 | 0 | 3 | 0 | 89 |
+| last60d | 2026-10-22 | 15 | 96 | 0 | 11 | 0 | 150 |
+| 90d | 2026-09-22 | 17 | 131 | 0 | 15 | 0 | 185 |
+| last180d | 2026-06-24 | 57 | 260 | 0 | 62 | 1 | 458 |
+| 360d | 2025-12-26 | 61 | 284 | 0 | 86 | 1 | 487 |
+| last720d | 2024-12-31 | 71 | 334 | 0 | 136 | 1 | 654 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:56:49Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:28:17Z._
