@@ -14,12 +14,12 @@ x install croc
 
 ## Code insight
 
-Total: **129,818** lines of code across **424** files in the top 5 languages.
+Total: **130,280** lines of code across **428** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 60,643 | 2,826 | 5,304 | 292 |
-| Json | 34,153 | 0 | 0 | 26 |
+| Go | 61,057 | 2,847 | 5,343 | 296 |
+| Json | 34,201 | 0 | 0 | 26 |
 | TypeScript | 17,765 | 137 | 876 | 82 |
 | Tsx | 5,691 | 11 | 365 | 23 |
 | Css | 3,933 | 0 | 708 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,269 · **Forks**: 1,693 · **Open issues**: 648 · **Contributors**: 172
+- **Stars**: 41,273 · **Forks**: 1,695 · **Open issues**: 649 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 242 · **Merged PRs**: 575 · **Open PRs**: 4 · **Closed issues**: 645 · **Open issues**: 3 · **Commits**: 2719
+- **Releases**: 242 · **Merged PRs**: 583 · **Open PRs**: 2 · **Closed issues**: 646 · **Open issues**: 3 · **Commits**: 2727
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 9 | 76 | 4 | 3 | 2 | 104 |
-| last60d | 2026-10-27 | 16 | 108 | 4 | 10 | 2 | 165 |
-| 90d | 2026-09-27 | 17 | 139 | 4 | 15 | 2 | 200 |
-| last180d | 2026-06-29 | 58 | 271 | 4 | 61 | 3 | 473 |
-| 360d | 2025-12-31 | 62 | 297 | 4 | 86 | 3 | 502 |
-| last720d | 2025-01-05 | 70 | 347 | 4 | 135 | 3 | 659 |
+| 30d | 2026-11-27 | 8 | 81 | 2 | 3 | 2 | 111 |
+| last60d | 2026-10-28 | 16 | 116 | 2 | 11 | 2 | 172 |
+| 90d | 2026-09-28 | 17 | 147 | 2 | 16 | 2 | 207 |
+| last180d | 2026-06-30 | 58 | 277 | 2 | 61 | 3 | 480 |
+| 360d | 2026-01-01 | 62 | 305 | 2 | 87 | 3 | 509 |
+| last720d | 2025-01-06 | 70 | 354 | 2 | 136 | 3 | 667 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:18Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:38:18Z._
