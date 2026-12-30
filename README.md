@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,293 · **Forks**: 1,701 · **Open issues**: 649 · **Contributors**: 178
+- **Stars**: 41,298 · **Forks**: 1,700 · **Open issues**: 649 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 242 · **Merged PRs**: 600 · **Open PRs**: 2 · **Closed issues**: 648 · **Open issues**: 1 · **Commits**: 2749
+- **Releases**: 242 · **Merged PRs**: 600 · **Open PRs**: 4 · **Closed issues**: 648 · **Open issues**: 1 · **Commits**: 2749
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 8 | 92 | 2 | 5 | 0 | 105 |
-| last60d | 2026-10-30 | 16 | 133 | 2 | 13 | 0 | 171 |
-| 90d | 2026-09-30 | 17 | 165 | 2 | 18 | 0 | 224 |
-| last180d | 2026-07-02 | 56 | 295 | 2 | 63 | 1 | 494 |
-| 360d | 2026-01-03 | 62 | 323 | 2 | 87 | 1 | 527 |
-| last720d | 2025-01-08 | 70 | 372 | 2 | 137 | 1 | 686 |
+| 30d | 2026-11-30 | 8 | 88 | 4 | 5 | 0 | 105 |
+| last60d | 2026-10-31 | 15 | 133 | 4 | 13 | 0 | 171 |
+| 90d | 2026-10-01 | 17 | 164 | 4 | 18 | 0 | 224 |
+| last180d | 2026-07-03 | 56 | 295 | 4 | 62 | 1 | 494 |
+| 360d | 2026-01-04 | 62 | 323 | 4 | 87 | 1 | 527 |
+| last720d | 2025-01-09 | 70 | 372 | 4 | 136 | 1 | 686 |
 
 ## Release assets
 
@@ -125,4 +125,4 @@ Install metadata for croc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:14:27Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:14:18Z._
